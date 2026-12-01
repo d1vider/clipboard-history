@@ -6,6 +6,9 @@
 cursor with the last things you copied (text, links, images, screenshots and files). Click one and
 it's pasted where you were typing.
 
+**Try it free for 14 days**, then [buy a license on Gumroad](https://9943671112177.gumroad.com/l/kmzvop)
+(lifetime, 2 Macs, free updates).
+
 ## Features
 
 - **⇧⌘V** opens your history next to the text cursor (other shortcuts available)
@@ -17,7 +20,8 @@ it's pasted where you were typing.
 - Skips passwords copied from password managers (1Password, Bitwarden, …)
 - Pause recording anytime; optional Open at Login
 - **One-click updates** from the menu-bar icon
-- Everything stays on your Mac. No account, no tracking, no internet except the update check.
+- Everything stays on your Mac. No account, no tracking. It only goes online to check for updates
+  and your license.
 
 Requires macOS 13 (Ventura) or newer. Works on Apple Silicon and Intel Macs.
 
@@ -34,6 +38,12 @@ Requires macOS 13 (Ventura) or newer. Works on Apple Silicon and Intel Macs.
    Without it, clicking an item copies it and you press ⌘V yourself.
 
 A clipboard icon appears in the menu bar. Press **⇧⌘V** to start.
+
+## Buying a license
+
+After the 14-day trial, [buy a license on Gumroad](https://9943671112177.gumroad.com/l/kmzvop). Your key is in the
+receipt email and in your Gumroad Library. Click the menu-bar icon → **Enter License Key…** → paste it →
+**Activate**. A key works on 2 Macs; got a new Mac? Reply to your receipt email and we'll reset it.
 
 ## Updating
 
