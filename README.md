@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="160" alt="Clipboard History icon"></p>
+
 # Clipboard History for Mac
 
 **Everything you copy, one shortcut away.** Press **⇧⌘V** anywhere and a panel opens right next to your
@@ -17,7 +19,7 @@ it's pasted where you were typing.
 - **One-click updates** from the menu-bar icon
 - Everything stays on your Mac. No account, no tracking, no internet except the update check.
 
-Requires macOS 13 (Ventura) or newer, on Apple Silicon (M1 or newer).
+Requires macOS 13 (Ventura) or newer. Works on Apple Silicon and Intel Macs.
 
 ## Install
 
