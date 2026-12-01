@@ -6,7 +6,7 @@
 cursor with the last things you copied (text, links, images, screenshots and files). Click one and
 it's pasted where you were typing.
 
-**Try it free for 14 days**, then [buy a license on Gumroad](https://9943671112177.gumroad.com/l/kmzvop)
+**Try it free for 14 days**, then [buy a license on Gumroad](https://9943671112177.gumroad.com/l/clipboard-history)
 (lifetime, 2 Macs, free updates).
 
 ## Features
@@ -41,7 +41,7 @@ A clipboard icon appears in the menu bar. Press **⇧⌘V** to start.
 
 ## Buying a license
 
-After the 14-day trial, [buy a license on Gumroad](https://9943671112177.gumroad.com/l/kmzvop). Your key is in the
+After the 14-day trial, [buy a license on Gumroad](https://9943671112177.gumroad.com/l/clipboard-history). Your key is in the
 receipt email and in your Gumroad Library. Click the menu-bar icon → **Enter License Key…** → paste it →
 **Activate**. A key works on 2 Macs; got a new Mac? Reply to your receipt email and we'll reset it.
 
