@@ -15,6 +15,7 @@ it's pasted where you were typing.
 - Keeps your last 25 copies (or 50 / 100 / 200)
 - Text keeps its formatting; **⇧↩** pastes it as plain text
 - Images and **screenshots are saved automatically**, even ones macOS saves to your Desktop
+- **Save screenshots** to Photos or a folder with ⌘S, or **drag** any item into another app
 - **Pin** things you use often; pinned items survive "Clear all" and restarts
 - **Type to search**, ↑ ↓ to move, ↩ to paste, **⌘1–⌘9** to paste instantly
 - Skips passwords copied from password managers (1Password, Bitwarden, …)
